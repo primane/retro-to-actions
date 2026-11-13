@@ -1,0 +1,28 @@
+#Fake retro notes go here in a later step.
+Sprint 14 retro - Team Nebula (fictional) - PlantPal app
+facilitator: Sam   |   ~45 min, 6 ppl, remote
+
+WENT WELL
+- shipped the watering reminder feature!! users love it acc. to app store reviews
+- pairing between Lea + Tom on the notif service was great, faster PR reviews
+- standup kept to 15 min most days :)
+
+DIDN'T GO WELL
+- deploy on wed broke the login for android, rollback took 2h. nobody knew who was on call??
+- stories keep coming into sprint w/o acceptance criteria, dev starts then asks PO questions mid-sprint
+- QA env down 3 days, again. vendor ticket open since sprint 12
+- too many meetings tues/wed, devs say no focus time
+- design handoff late for the photo-upload story -> spilled to next sprint
+- flaky e2e tests, ppl just hit re-run
+
+IDEAS / DISCUSSION
+- on-call rota? someone should set it up. maybe weekly rotation
+- DoR checklist - PO to try before refinement. "no AC no sprint" rule??
+- escalate QA env w/ vendor mgmt, its been 3 sprints!!
+- no-meeting wed afternoons (team agreed, need to tell other teams)
+- design to share drafts 1 sprint ahead
+- someone look at flaky tests, at least list the worst 5
+- release checklist incl. android smoke test before deploy
+- celebrate reminder feature launch - team lunch?
+
+parking lot: should we move to 3wk sprints? (not decided, revisit next retro)

@@ -1,0 +1,13 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# python clutter
+.venv/
+__pycache__/
+*.pyc
+
+# mac clutter
+.DS_Store
+# Claude preview screenshots (not part of the app)
+Claude outputs/

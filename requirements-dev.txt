@@ -1,0 +1,5 @@
+# Tools for building and checking the app on your laptop.
+# Not needed to run the app, so Streamlit Cloud doesn't install these.
+pre-commit
+detect-secrets
+pip-audit
