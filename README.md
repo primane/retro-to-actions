@@ -90,3 +90,9 @@ pre-commit install
 ---
 
 Built by Priyanka Mane, IT project manager and agile coach.
+
+## License
+
+Copyright 2026 Priyanka Mane. Free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Selling it or using it commercially needs my written permission.
+
+Third-party material, such as fonts, libraries and photos, keeps its own licence.
